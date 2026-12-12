@@ -1,0 +1,1 @@
+Version 1.1. Open with Live Server (localhost) or deploy over HTTPS. Geoapify browser key is in js/config.js; restrict allowed origins before publication. Map requires internet and valid quota. GPS requires permission. WhatsApp and Telegram links prepare messages; user must send them. Verify recipient accounts. Demo rates and routes require confirmation. No backend.

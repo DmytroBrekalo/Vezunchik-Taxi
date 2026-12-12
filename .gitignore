@@ -1,0 +1,8 @@
+# Local OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local development artifacts
+.dev.vars
+.wrangler/
